@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noël Trip | 크리스마스 여행 노트</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff9ed;color:#103f39;font:16px/1.6 system-ui,sans-serif;word-break:keep-all}
+header{background:linear-gradient(#092d33,#176158);color:#fff9ed;overflow:hidden}
+nav,main,.hero{width:min(1080px,90%);margin:auto}
+nav,.hero,.row{display:flex;align-items:center;justify-content:space-between}
+nav{padding:19px 0;border-bottom:1px solid #ffffff30}
+b{font:bold 25px Georgia}a{color:inherit;text-decoration:none}
+.hero{min-height:435px}.hero section{flex:none;z-index:1}
+small{letter-spacing:3px;font-weight:700;color:#ffcf83}
+h1{font-size:clamp(36px,4.5vw,62px);line-height:1.24;letter-spacing:-.055em;margin:18px 0 30px}
+button,.cta,input{font:inherit;color:inherit;border:1px solid #cdd7ce;border-radius:12px;padding:11px 16px;background:white}
+button,.cta{cursor:pointer;font-weight:700}
+.cta{background:#c93735;border:0;color:white;display:inline-block;padding:13px 24px;border-radius:40px}
+button:hover,.cta:hover{filter:brightness(.93)}
+svg{width:62%;margin-right:-5%;align-self:flex-end}
+main{padding:42px 0 70px}h2{margin:0 0 17px;letter-spacing:-1px}
+#cities,.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+#cities button{text-align:left;font-size:21px;padding:17px 22px}
+button span{display:block;font-size:14px;font-weight:400}
+button[aria-pressed=true]{background:#104c43;color:white;border-color:#104c43}
+.grid{grid-template-columns:3fr 2fr;margin-top:22px}
+article{background:#fffefa;padding:26px;border:1px solid #e8deca;border-radius:18px}
+.row{flex-wrap:wrap;gap:8px}.row h2{margin:0}
+input{max-width:100%;min-width:0;padding:9px}
+h3{font-size:14px;color:#b43632;margin:18px 0 6px}
+.note{width:100%}label{display:block;padding:9px 0;border-bottom:1px dashed #dedacf;cursor:pointer}
+input[type=checkbox]{accent-color:#146354;width:18px;height:18px;vertical-align:middle;margin-right:10px}
+:checked+span{text-decoration:line-through;color:#74847b}
+footer{font-size:14px;margin-top:20px}
+@media(max-width:740px){.hero{display:block;text-align:center;padding-top:34px}svg{display:block;width:100%;margin:0 auto}h1{margin:10px 0 20px}.grid{grid-template-columns:1fr}#cities{gap:6px}#cities button{padding:12px 3px;text-align:center;font-size:17px}button span{font-size:12px}article{padding:17px}main{padding-top:28px}}
+</style>
+<header>
+<nav><b>✳ Noël Trip</b><a href="#plan">내 여행 노트 ↘</a></nav>
+<div class="hero"><section><small id="days"></small>
+<h1>이번 크리스마스,<br>어디로 떠날까요?</h1>
+<a class="cta" href="#choose">여행지 고르기　↓</a></section>
+<svg viewBox="0 0 600 420" aria-label="보름달 아래 전구가 빛나는 눈 덮인 마을" role="img">
+<defs>
+<g id="pine"><path fill="#092f31" d="M0 0L-28 65H-17L-40 110H-25L-50 155H50L25 110H40L17 65H28Z"/><path fill="#deeee6" d="M0 0L-18 42L0 32L15 36ZM-17 65L-31 93L0 78L31 93L17 65L0 56Z"/></g>
+<g id="house"><path fill="currentColor" d="M0 0V-80L60-140L120-80V0Z"/><path stroke="#fff9ed" stroke-width="13" fill="none" d="M-10-74L60-144L130-74"/><path fill="#582f2e" d="M46 0V-48H74V0Z"/><path stroke="#ffce73" stroke-width="18" d="M22-50v27M98-50v27M60-94v22"/></g>
+</defs>
+<circle cx="410" cy="105" r="67" fill="#ffe4a2"/>
+<path fill="#528e82" d="M0 300L170 122L260 213L340 146L400 203L500 100L600 202V420H0Z"/>
+<path fill="#e1efe8" d="M110 185L170 122L236 189L183 164L169 182L150 163ZM440 162L500 100L570 172L510 146L490 160L478 144Z"/>
+<use href="#pine" x="122" y="169"/><use href="#pine" x="521" y="159"/>
+<path fill="#c0dbd4" d="M0 345Q300 225 600 321V420H0Z"/>
+<use href="#house" transform="translate(390 306) scale(.8)" color="#be4636"/>
+<use href="#house" transform="translate(166 339) scale(1.1)" color="#cb4936"/>
+<path fill="#fff9ed" d="M0 330Q200 381 440 312Q540 281 600 330V420H0Z"/>
+<use href="#pine" transform="translate(359 126) scale(1.46)"/>
+<path stroke="#ffcf68" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 15" fill="none" d="M334 202Q360 224 384 202M320 252Q360 280 398 252M305 302Q350 339 414 302"/>
+<text x="359" y="146" text-anchor="middle" font-size="48" fill="#ffd06e">★</text>
+<use href="#pine" x="77" y="228"/><use href="#pine" x="536" y="232"/>
+<g id="snow" fill="white"></g></svg></div></header>
+<main><h2 id="choose">겨울 여행지 3선</h2>
+<div id="cities"><button>삿포로<span>일본 · 눈길 산책</span></button><button>빈<span>오스트리아 · 음악</span></button><button>서울<span>한국 · 도심 야경</span></button></div>
+<div class="grid" id="plan"><article><div class="row"><h2 id="title"></h2><input type="date" id="start" aria-label="출발일"></div><div id="route"></div><button id="reset" style="margin-top:16px">추천 일정 복원</button></article>
+<article><div class="row"><h2>준비물</h2><strong id="count"></strong></div><div id="items"></div></article></div>
+<footer id="status">도시별 일정과 준비물은 이 브라우저에 자동 저장됩니다. 방문 전 운영일과 날씨를 확인하세요.</footer></main>
+<script>
+const $=id=>document.getElementById(id)
+for(let i=0;i<100;i++){
+ const dot=document.createElementNS('http://www.w3.org/2000/svg','circle')
+ dot.setAttribute('cx',Math.random()*600)
+ dot.setAttribute('cy',Math.random()*360)
+ dot.setAttribute('r',Math.random()*2+.5)
+ $('snow').append(dot)
+}
+const now=new Date(),year=now.getFullYear()+(now.getMonth()==11&&now.getDate()>25?1:0)
+const left=Math.round((new Date(year,11,25)-new Date(now.getFullYear(),now.getMonth(),now.getDate()))/86400000)
+$('days').textContent=left?'CHRISTMAS  D−'+left:'MERRY CHRISTMAS!'
+const trips=[
+ ['삿포로','오도리 공원 산책 → 스스키노에서 라멘','오타루 운하 → 사카이마치 거리','니조 시장 → 삿포로역 쇼핑'],
+ ['빈','슈테판 대성당 → 그라벤 거리','쇤브룬 궁전 → 저녁 음악회','벨베데레 궁전 → 카페에서 멜랑주'],
+ ['서울','명동 거리 → 청계천 야경','경복궁 → 서촌 산책 → 광화문광장','남산 산책 → 을지로 카페']]
+const buttons=[...$('cities').children]
+let data={}
+try{data=JSON.parse(localStorage.getItem('noel-v1'))||{}}catch{}
+function save(){
+ try{localStorage.setItem('noel-v1',JSON.stringify(data))}
+ catch{$('status').textContent='브라우저 저장이 차단되어 새로고침하면 변경 내용이 사라집니다.'}
+}
+function select(i){
+ data.city=i
+ const trip=trips[i], state=data[i]??={date:year+'-12-24',notes:trip.slice(1),packed:[]}
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+ $('title').textContent=trip[0]+' 2박 3일'
+ const start=$('start')
+ start.value=state.date
+ function render(){
+ $('route').replaceChildren()
+ state.notes.forEach((note,j)=>{
+ const day=document.createElement('h3'),field=document.createElement('input')
+ const date=new Date(state.date+'T12:00:00')
+ date.setDate(date.getDate()+j)
+ day.textContent='DAY 0'+(j+1)+(state.date?'　'+date.toLocaleDateString('ko-KR',{month:'long',day:'numeric',weekday:'short'}):'')
+ field.className='note'
+ field.setAttribute('aria-label',day.textContent+' 일정')
+ field.value=note
+ field.oninput=()=>{state.notes[j]=field.value;save()}
+ $('route').append(day,field)
+ })
+ }
+ start.onchange=()=>{state.date=start.value;render();save()}
+ $('reset').onclick=()=>{if(confirm('이 도시의 3일 일정을 추천 내용으로 되돌릴까요?')){state.notes=trip.slice(1);render();save()}}
+ render()
+ const list=[i===2?'신분증':'여권','교통편 및 숙소 예약 확인','방한 외투와 장갑','미끄럼 방지 신발','충전기와 보조 배터리','크리스마스 카드']
+ $('items').replaceChildren()
+ function count(){$('count').textContent=state.packed.filter(Boolean).length+' / '+list.length}
+ list.forEach((name,j)=>{
+ const label=document.createElement('label'),box=document.createElement('input'),span=document.createElement('span')
+ box.type='checkbox';box.checked=!!state.packed[j];span.textContent=name
+ box.onchange=()=>{state.packed[j]=box.checked;count();save()}
+ label.append(box,span);$('items').append(label)
+ })
+ count();save()
+}
+buttons.forEach((b,i)=>b.onclick=()=>select(i))
+select(data.city??0)
+</script>
+</html>
